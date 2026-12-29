@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
 {% feed_meta %}
-<link rel="preload" href="/assets/fonts/alexandria-bold-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alyamama:wght@800&family=Markazi+Text:wght@400;700&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#main">روح للكلام على طول</a>
 <header class="page top">
-<a class="name" href="/">عبدالله سيد</a>
+<a class="sign" href="/" aria-label="عبدالله سيد، أول المدونة"></a>
 <nav aria-label="القائمة"><a href="/#posts">المقالات</a><a href="/about/">أنا مين</a><a href="{{ site.contact }}">كلّمني</a></nav>
 </header>
 <main id="main">{{ content }}</main>

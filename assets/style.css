@@ -1,16 +1,10 @@
-@font-face { font-family: Alexandria; font-weight: 700; font-display: swap; src: url(fonts/alexandria-bold-arabic.woff2) format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF; }
-@font-face { font-family: Alexandria; font-weight: 700; font-display: swap; src: url(fonts/alexandria-bold-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
-@font-face { font-family: Tajawal; font-weight: 400; font-display: swap; src: url(fonts/tajawal-regular-arabic.woff2) format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF; }
-@font-face { font-family: Tajawal; font-weight: 400; font-display: swap; src: url(fonts/tajawal-regular-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
-@font-face { font-family: Tajawal; font-weight: 700; font-display: swap; src: url(fonts/tajawal-bold-arabic.woff2) format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF; }
-@font-face { font-family: Tajawal; font-weight: 700; font-display: swap; src: url(fonts/tajawal-bold-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
 :root { --ink: #14213a; --soft: #4d5a70; --paper: #fff; --sheet: #edf2f9; --rule: #cfd9e7; --pen: #c8202b; color-scheme: light; }
 @media (prefers-color-scheme: dark) { :root { --ink: #edf1f8; --soft: #a9b5c8; --paper: #101827; --sheet: #1b2638; --rule: #35435a; --pen: #ff7b80; color-scheme: dark; } }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-padding-top: 1rem; }
-body { font: 1.1875rem/1.85 Tajawal, Tahoma, sans-serif; color: var(--ink); background: var(--paper); }
+body { font: 1.45rem/1.7 'Markazi Text', 'Noto Naskh Arabic', Tahoma, serif; color: var(--ink); background: var(--paper); }
 .page { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
-h1, h2, h3, .name { font-family: Alexandria, Tahoma, sans-serif; font-weight: 700; line-height: 1.5; text-wrap: balance; }
+h1, h2, h3 { font-family: Alyamama, 'Noto Naskh Arabic', Tahoma, serif; font-weight: 800; line-height: 1.5; text-wrap: balance; }
 h1 { font-size: clamp(1.85rem, 4.6vw, 3.1rem); line-height: 1.42; }
 h2 { font-size: clamp(1.35rem, 2.6vw, 1.75rem); }
 h3 { font-size: 1.2rem; }
@@ -19,7 +13,7 @@ a { color: inherit; text-decoration-color: var(--pen); text-decoration-thickness
 button { font: inherit; color: inherit; cursor: pointer; }
 .skip { position: absolute; inset-inline-start: -999rem; } .skip:focus { inset: 1rem 1rem auto auto; background: var(--paper); padding: .5rem 1rem; z-index: 2; }
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; padding-block: 1rem; }
-.name { font-size: 1.2rem; text-decoration: none; }
+.sign { display: block; inline-size: 15.5rem; aspect-ratio: undefined / undefined; background: var(--ink); mask: url(signature.png) center / contain no-repeat; -webkit-mask: url(signature.png) center / contain no-repeat; } .sign:hover { background: var(--pen); } .sign.big { inline-size: 20rem; max-inline-size: 100%; margin-block-start: 3rem; }
 nav[aria-label="القائمة"] { display: flex; gap: 1.4rem; } nav[aria-label="القائمة"] a { text-decoration: none; padding-block: .5rem; } nav a:hover { text-decoration: underline !important; }
 section { padding-block: clamp(2.25rem, 5vw, 4rem); }
 .button { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 700; padding: .65rem 1.5rem; border-radius: 8px; }
@@ -41,15 +35,15 @@ section { padding-block: clamp(2.25rem, 5vw, 4rem); }
 .posts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.25rem 3.5rem; margin-block-start: 1.25rem; }
 .card { text-decoration: none; display: grid; gap: .4rem; align-content: start; } .card p { color: var(--soft); } .card:hover h3 { text-decoration: underline; text-decoration-color: var(--pen); text-underline-offset: .35em; }
 .card:first-child { grid-column: 1 / -1; padding-block-end: 2.25rem; border-block-end: 1px solid var(--rule); } .card:first-child h3 { font-size: clamp(1.45rem, 3.2vw, 2.1rem); } .card:first-child p { max-inline-size: 44rem; }
-time { color: var(--soft); font-size: 1rem; }
+time { color: var(--soft); font-size: 1.2rem; }
 .work ul { padding: 0; list-style: none; display: grid; gap: .9rem; margin-block-start: 1rem; } .work a { font-weight: 700; }
 .contact { background: var(--sheet); padding-block: clamp(2.25rem, 5vw, 3.5rem); } .contact .page { display: grid; gap: .75rem; justify-items: start; }
-footer { padding-block: 1.75rem; color: var(--soft); font-size: 1rem; } footer .page { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; } footer a { margin-inline-end: 1.25rem; }
+footer { padding-block: 1.75rem; color: var(--soft); font-size: 1.2rem; } footer .page { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; } footer a { margin-inline-end: 1.25rem; }
 .post { max-inline-size: 44rem; padding-block: 1.5rem 3.5rem; } .post h1 { font-size: clamp(1.7rem, 4vw, 2.5rem); }
 .by { color: var(--soft); margin-block: .75rem 2rem; } .by a { margin-inline-end: 1rem; }
 .text > * + * { margin-block-start: 1.15rem; } .text h2 { margin-block-start: 2.5rem; } .text ul, .text ol { padding-inline-start: 1.5rem; } .text li + li { margin-block-start: .5rem; }
-code { font: .88em/1.7 Consolas, 'SFMono-Regular', Menlo, monospace; direction: ltr; unicode-bidi: isolate; background: var(--sheet); padding: .1em .35em; border-radius: 4px; }
-pre { direction: ltr; text-align: left; background: var(--sheet); border-radius: 8px; padding: 1rem 1.25rem; overflow-x: auto; } pre code { background: none; padding: 0; } pre.ar, .ar pre { direction: rtl; text-align: right; white-space: pre-wrap; } .ar code { direction: rtl; font-family: Tajawal, Tahoma, sans-serif; font-size: 1rem; }
+code { font: .74em/1.7 Consolas, 'SFMono-Regular', Menlo, monospace; direction: ltr; unicode-bidi: isolate; background: var(--sheet); padding: .1em .35em; border-radius: 4px; }
+pre { direction: ltr; text-align: left; background: var(--sheet); border-radius: 8px; padding: 1rem 1.25rem; overflow-x: auto; } pre code { background: none; padding: 0; } pre.ar, .ar pre { direction: rtl; text-align: right; white-space: pre-wrap; } .ar code { direction: rtl; font-family: 'Markazi Text', Tahoma, serif; font-size: 1.3rem; }
 table { border-collapse: collapse; inline-size: 100%; } th, td { text-align: start; vertical-align: top; padding: .6rem .5rem; border-block-end: 1px solid var(--rule); }
 .after { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-block: 2.75rem; }
 .more { display: grid; gap: .6rem; }
