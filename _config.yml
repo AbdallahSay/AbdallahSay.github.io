@@ -12,6 +12,8 @@ author:
 social:
   name: عبدالله سيد
   links: [https://github.com/AbdallahSay, https://abdallah-sayed-portfolio.vercel.app]
+job: Full-Stack Software Developer
+role: Founder of Masar Tech
 contact: https://abdallah-sayed-portfolio.vercel.app/#contact
 plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
 exclude: [README.md, LICENSE, card.html]

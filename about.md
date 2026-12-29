@@ -4,6 +4,8 @@ title: أنا مين
 description: عبدالله سيد، ببني برامج ومواقع من القاهرة تحت اسم Masar Tech. بشتغل بـ .NET وAngular وNext.js، وبكتب عن البناء بالـ AI.
 permalink: /about/
 ---
+<p class="job lead" lang="en" dir="ltr">Full-Stack Software Developer, Founder of Masar Tech</p>
+
 أنا عبدالله سيد. ببني برامج ومواقع من القاهرة تحت اسم **Masar Tech**: منصات بيشترك فيها أكتر من عميل، وبرامج بتشيل شغل كان بيتعمل بالإيد.
 
 في السيرفر بشتغل بـ C#‎ وASP.NET Core وSQL Server، وفي الواجهات بـ Angular وReact وNext.js.

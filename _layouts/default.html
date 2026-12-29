@@ -9,11 +9,12 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alyamama:wght@800&family=Markazi+Text:wght@400;700&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+{% if page.url == "/" or page.url == "/about/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"{{ site.url }}{{ page.url }}","mainEntity":{"@type":"Person","@id":"{{ site.url }}/about/#me","name":"Abdallah Sayed","alternateName":"{{ site.title }}","jobTitle":"{{ site.job }}","url":"{{ site.url }}/about/","worksFor":{"@type":"Organization","name":"Masar Tech"},"sameAs":{{ site.social.links | jsonify }}}}</script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">روح للكلام على طول</a>
 <header class="page top">
-<a class="sign" href="/" aria-label="عبدالله سيد، أول المدونة"></a>
+<div class="who"><a class="sign" href="/" aria-label="عبدالله سيد، أول المدونة"></a><p class="job" lang="en" dir="ltr">{{ site.job }}</p></div>
 <nav aria-label="القائمة"><a href="/#posts">المقالات</a><a href="/about/">أنا مين</a><a href="{{ site.contact }}">كلّمني</a></nav>
 </header>
 <main id="main">{{ content }}</main>
