@@ -1,5 +1,6 @@
 ---
-title: 21 plugin لـ Claude Code، وتبدأ منين
+title: فريق plugins لـ Claude Code، وتبدأ منين
+redirect_from: /21-claude-code-plugins/
 description: بتقود المشروع من الفكرة لأول عميل، ومفتوحة المصدر. إيه اللي بتعمله، ونتيجة التجربة بالأرقام، وإيه اللي ما تقدرش عليه.
 date: 2026-12-29 11:00:00 +0200
 ---
@@ -11,7 +12,7 @@ date: 2026-12-29 11:00:00 +0200
 
 `approach` هو اللي بيقود. الشغل عنده 8 مراحل، من الفكرة لحد بعد الإطلاق، وكل مرحلة آخرها بوابة محتاجة دليل. لو بوابة فشلت، بيرجع للمرحلة اللي حصل فيها السبب.
 
-والباقيين كل واحد مجاله: `ui-ux` للتصميم، و`database` للبيانات، و`app-security` للأمان، و`payments` للدفع، و`seo` لجوجل، و`marketing` للتسويق. القايمة كاملة في [صفحة الـ plugins](https://abdallahsay.github.io/engineering-plugins/plugins.html).
+والباقيين كل واحد مجاله: `ui-ux` للتصميم، و`database` للبيانات، و`app-security` للأمان، و`payments` للدفع، و`seo` لجوجل، و`marketing` للتسويق، و`blog` للمدونة. القايمة كاملة في [صفحة الـ plugins](https://abdallahsay.github.io/engineering-plugins/plugins.html).
 
 وإنت بتوافق بنفسك على الفكرة، والقرارات اللي صعب ترجع فيها، والشاشات، والإطلاق.
 

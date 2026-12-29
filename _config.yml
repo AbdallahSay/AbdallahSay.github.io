@@ -15,10 +15,12 @@ social:
 job: Full-Stack Software Developer
 role: Founder of Masar Tech
 contact: https://abdallah-sayed-portfolio.vercel.app/#contact
-plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed, jekyll-redirect-from]
 exclude: [README.md, LICENSE, card.html]
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "" }
     values: { image: /assets/card.png }
+  - scope: { path: google24e9b92fc5e50daf.html }
+    values: { sitemap: false }

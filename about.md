@@ -12,7 +12,7 @@ permalink: /about/
 
 ## شغل تقدر تفتحه
 
-- [21 plugin لـ Claude Code](https://abdallahsay.github.io/engineering-plugins/): بتقود المشروع من الفكرة لأول عميل، والكود كله [مفتوح](https://github.com/AbdallahSay/engineering-plugins).
+- [22 plugin لـ Claude Code](https://abdallahsay.github.io/engineering-plugins/): بتقود المشروع من الفكرة لأول عميل، والكود كله [مفتوح](https://github.com/AbdallahSay/engineering-plugins).
 - [Factory Quote Generator](https://factory-quote-frontend.vercel.app): بتدخّل بيانات البيع، ويطلعلك عرض سعر Word وPDF. [الكود](https://github.com/AbdallahSay/factory-quote-generator).
 - [Nabra Studio](https://nabra-studio.vercel.app): صوت لنص، ونص لصوت بالمصري والفصحى. [الكود](https://github.com/AbdallahSay/Nabra).
 - منيو QR للمطاعم: لسه بيتبني.
