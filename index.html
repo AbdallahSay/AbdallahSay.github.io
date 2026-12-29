@@ -1,27 +1,32 @@
 ---
 layout: default
-title: عبدالله سيد | شرح بناء المشاريع بالـ AI
+title: عبدالله سيد | شروحات بالعربي لبناء المشاريع
+best: /tests-passed-design-was-wrong/
+best_points: [الناس بتقول الكلمة دي؟, دي صورة الحاجة نفسها؟, الحركة دي ممكن تحصل في الحقيقة؟, بتبان إزاي على نت ضعيف؟]
 ---
+{% assign best = site.posts | where: "url", page.best | first %}
 <section class="page hero">
 <div>
-<h1>ابني مشروعك بالـ AI،<br>وخلّيه <span class="caught">شغال بجد<svg class="pen" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M262 13C205 1 88 2 38 13 4 21 2 41 36 50c56 13 178 12 228-1 38-10 36-32-6-40C224 3 170 4 128 8"/></svg></span></h1>
-<p>شروحات بالعربي لـ Claude Code والبناء بالـ AI، وجاي بعدها <bdi>.NET</bdi> وAngular وقواعد البيانات. كل مقال فيه حاجة تطبّقها في مشروعك.</p>
-<a class="button" href="#posts">ابدأ من هنا</a>
+<h1>ابني مشروعك،<br>وخلّيه <span class="caught">شغال بجد<svg class="pen" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M262 13C205 1 88 2 38 13 4 21 2 41 36 50c56 13 178 12 228-1 38-10 36-32-6-40C224 3 170 4 128 8"/></svg></span></h1>
+<p>شروحات بالعربي، وكل مقال فيه حاجة تطبّقها في مشروعك. بدأنا <span class="whole">بالبناء بالـ AI،</span> وجاي بعده <bdi>.NET</bdi> وAngular وقواعد البيانات.</p>
 </div>
-<div class="game" id="game">
-<h2>فين الغلطة؟</h2>
-<p class="ask">الكود ده بيشتغل، وفيه سطر هيعمل مشكلة. دوس عليه.</p>
+<a class="best" id="posts" href="{{ best.url }}"><h2>{{ best.title }}</h2>
+<ul>{% for q in page.best_points %}<li>{{ q }}</li>{% endfor %}</ul>
+<span class="button">اقرا المقال</span></a>
+</section>
+<section class="page"><h2>باقي المقالات</h2>
+<div class="posts">{% for p in site.posts %}{% unless p.url == page.best %}<a class="card" href="{{ p.url }}"><h3>{{ p.title }}</h3><p>{{ p.description }}</p>{% include date.html date=p.date %}</a>{% endunless %}{% endfor %}</div>
+</section>
+<section class="page"><div class="game" id="game">
+<div class="say"><h2>فين الغلطة؟</h2>
+<p>الكود ده بيشتغل، وفيه سطر هيعمل مشكلة. دوس عليه.</p></div>
 <div class="sheet">
 <p class="scene">API بيرجّع طلب العميل</p>
 <div class="rows"><button><code>[Authorize, HttpGet("{id}")]</code></button><button><code>var order = await db.Orders.FindAsync(id);</code></button><button><code>if (order is null) return NotFound();</code></button><button><code>return Ok(order);</code></button></div>
 </div>
-<p class="note" aria-live="polite"></p>
-<button class="next" hidden>واحدة كمان</button>
-</div>
-</section>
-<section class="page" id="posts"><h2>المقالات</h2>
-<div class="posts">{% for p in site.posts %}<a class="card" href="{{ p.url }}"><h3>{{ p.title }}</h3><p>{{ p.description }}</p>{% include date.html date=p.date %}</a>{% endfor %}</div>
-</section>
+<div class="answer"><p class="note" aria-live="polite"></p>
+<button class="next" hidden>واحدة كمان</button></div>
+</div></section>
 <section class="page tool"><div><h2>22 plugin لـ Claude Code، جاهزين تستخدمهم</h2>
 <p>بيخلّوا Claude يسأل قبل ما يكتب كود، ويفحص الأمان والتصميم والسرعة قبل ما يقولك خلصت. مجانية ومفتوحة المصدر.</p>
 <a class="button" href="https://abdallahsay.github.io/engineering-plugins/">شوف بتشتغل إزاي</a></div>

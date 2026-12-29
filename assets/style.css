@@ -18,10 +18,12 @@ nav[aria-label="القائمة"] { display: flex; gap: 1.4rem; } nav[aria-label=
 section { padding-block: clamp(2.25rem, 5vw, 4rem); }
 .button { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 700; padding: .65rem 1.5rem; border-radius: 8px; }
 .button:hover { background: var(--pen); }
-.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem 4.5rem; align-items: center; padding-block-start: 1.5rem; }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem 4.5rem; align-items: center; padding-block: 1rem 1.25rem; } .hero + section { padding-block-start: 1.25rem; } .whole { white-space: nowrap; }
 .hero > div:first-child { display: grid; gap: 1.25rem; justify-items: start; } .hero > div > p { color: var(--soft); }
-.game { background: var(--sheet); border-radius: 14px; padding: clamp(1.1rem, 3vw, 1.75rem); min-block-size: 31rem; }
-.game .ask { margin-block-end: .9rem; }
+.game { background: var(--sheet); border-radius: 14px; padding: clamp(1.1rem, 3vw, 2.25rem); display: grid; grid-template: "say sheet" auto "answer sheet" 1fr / 1fr 1.25fr; gap: .5rem 3rem; min-block-size: 22rem; }
+.say { grid-area: say; } .game .sheet { grid-area: sheet; align-self: start; } .answer { grid-area: answer; }
+.best { background: var(--sheet); border-radius: 14px; padding: clamp(1.25rem, 3vw, 2.25rem); display: grid; gap: 1rem; justify-items: start; text-decoration: none; } .best h2 { font-size: clamp(1.45rem, 2.8vw, 2rem); }
+.best ul { list-style: none; padding: 0; inline-size: 100%; } .best li { padding-block: .35rem; border-block-start: 1px solid var(--rule); } .best:hover .button { background: var(--pen); }
 .sheet { background: var(--paper); border-radius: 8px; padding: 1rem 1.25rem .5rem; }
 .scene { color: var(--soft); padding-block-end: .4rem; } .scene b { color: var(--ink); }
 .rows button { display: block; position: relative; inline-size: 100%; text-align: start; background: none; border: 0; border-block-start: 1px solid var(--rule); padding: .6rem .5rem; min-block-size: 3.2rem; }
@@ -34,7 +36,6 @@ section { padding-block: clamp(2.25rem, 5vw, 4rem); }
 .next { background: none; border: 2px solid var(--ink); border-radius: 8px; padding: .3rem 1.2rem; font-weight: 700; }
 .posts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.25rem 3.5rem; margin-block-start: 1.25rem; }
 .card { text-decoration: none; display: grid; gap: .4rem; align-content: start; } .card p { color: var(--soft); } .card:hover h3 { text-decoration: underline; text-decoration-color: var(--pen); text-underline-offset: .35em; }
-.card:first-child { grid-column: 1 / -1; padding-block-end: 2.25rem; border-block-end: 1px solid var(--rule); } .card:first-child h3 { font-size: clamp(1.45rem, 3.2vw, 2.1rem); } .card:first-child p { max-inline-size: 44rem; }
 time { color: var(--soft); font-size: 1.2rem; }
 .tool { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.5rem 4.5rem; align-items: center; } .tool > div { display: grid; gap: .9rem; justify-items: start; } .tool pre { min-inline-size: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .contact { background: var(--sheet); padding-block: clamp(2.25rem, 5vw, 3.5rem); } .contact .page { display: grid; gap: .75rem; justify-items: start; }
@@ -48,7 +49,7 @@ pre { direction: ltr; text-align: left; background: var(--sheet); border-radius:
 table { border-collapse: collapse; inline-size: 100%; } th, td { text-align: start; vertical-align: top; padding: .6rem .5rem; border-block-end: 1px solid var(--rule); }
 .after { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-block: 2.75rem; }
 .more { display: grid; gap: .6rem; }
-@media (max-width: 56rem) { .hero, .tool { grid-template-columns: 1fr; } .posts { grid-template-columns: 1fr; } .game { min-block-size: 32rem; } }
+@media (max-width: 56rem) { .hero, .tool { grid-template-columns: 1fr; } .posts { grid-template-columns: 1fr; } .game { grid-template: "say" "sheet" "answer" / minmax(0, 1fr); gap: .9rem; min-block-size: 36rem; align-content: start; } }
 @media (max-width: 26rem) { nav[aria-label="القائمة"] { gap: 1.1rem; } footer .page { display: block; } }
 @media (prefers-reduced-motion: reduce) { .pen path { animation: none; } }
 .who { inline-size: fit-content; max-inline-size: 100%; } .job { color: var(--soft); font-size: 1.2rem; line-height: 1.3; text-align: center; } .who.end { margin-block-start: 3rem; } .who .sign.big { margin-block-start: 0; } .job.lead { text-align: right; font-size: 1.4rem; }
