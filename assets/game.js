@@ -1,7 +1,8 @@
+// One wrong line in each: 0-based index of the line, and why it matters.
 const cases = [
-  { scene: null, wrong: 0, note: 'الساعة 3 العصر، و10 الصبح فات. الزرار شغال والاختبار ناجح، والزبون هيحجز معاد مش موجود.' },
-  { scene: 'فاتورة طلب أكل، بعد ما اتطبعت.', rows: ['2 كشري كبير: <b>90 جنيه</b>', '1 طاجن مكرونة: <b>70 جنيه</b>', 'التوصيل: <b>20 جنيه</b>', 'الإجمالي: <b>170 جنيه</b>'], wrong: 3, note: '90 و70 و20 يبقوا 180. الـ AI بيكتب الرقم اللي شكله معقول، فلازم حد يجمع.' },
-  { scene: 'بوست كتبه الـ AI لمطعم.', rows: ['افتتاح فرع الدقي يوم الجمعة', 'من 12 الضهر لـ 12 بالليل', 'وجبة الغدا بـ 120 جنيه', '50 زبون جرّبوا الفرع وحبّوه'], wrong: 3, note: 'الفرع لسه ما افتتحش. الـ 50 زبون دول من خيال الـ AI، والبوست كان هينزل بيهم.' },
+  { wrong: 1, note: 'أي حد عامل حساب يغيّر الرقم في اللينك ويشوف طلب غيره. هات الطلب برقمه وبصاحبه مع بعض.' },
+  { scene: 'حساب إجمالي الطلب في JavaScript', rows: ['const price = 0.1;', 'const delivery = 0.2;', 'const total = price + delivery;', 'if (total === 0.3) pay();'], wrong: 3, note: 'الدفع عمره ما هيشتغل: 0.1 + 0.2 بيطلعوا 0.30000000000000004. احسب الفلوس بالقروش.' },
+  { scene: 'تغيير سعر منتج واحد في SQL', rows: ['UPDATE Products', 'SET Price = 120', '-- WHERE Id = 7', 'SELECT @@ROWCOUNT;'], wrong: 2, note: 'الشرط بقى تعليق بسبب --، فكل المنتجات بقى سعرها 120. شغّل SELECT بنفس الشرط الأول.' },
 ];
 const game = document.getElementById('game'), scene = game.querySelector('.scene'), rows = game.querySelector('.rows'), note = game.querySelector('.note'), next = game.querySelector('.next');
 let now = 0;
@@ -14,5 +15,5 @@ rows.addEventListener('click', (e) => {
 });
 next.addEventListener('click', () => {
   const c = cases[++now]; delete rows.dataset.done; next.hidden = true; note.textContent = ''; scene.textContent = c.scene;
-  rows.innerHTML = c.rows.map((r) => `<button>${r}</button>`).join(''); rows.firstElementChild.focus({ preventScroll: true });
+  rows.innerHTML = c.rows.map((r) => `<button><code>${r}</code></button>`).join(''); rows.firstElementChild.focus({ preventScroll: true });
 });

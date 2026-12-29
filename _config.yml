@@ -1,10 +1,10 @@
 title: عبدالله سيد
-description: مدونة عبدالله سيد عن بناء البرامج بالـ AI، والغلطات اللي بتعدّي من الاختبارات، وإزاي تتمسك.
+description: شروحات بالعربي عن بناء المشاريع بالـ AI من الفكرة للنشر: Claude Code و.NET وAngular وقواعد البيانات، بخطوات متجرّبة.
 url: https://abdallahsay.github.io
 baseurl: ""
 lang: ar
 locale: ar_EG
-timezone: Africa/Cairo
+timezone: Africa/Cairo # وقت النشر بس، مش بيظهر
 permalink: /:title/
 author:
   name: عبدالله سيد
@@ -13,7 +13,6 @@ social:
   name: عبدالله سيد
   links: [https://github.com/AbdallahSay, https://abdallah-sayed-portfolio.vercel.app]
 job: Full-Stack Software Developer
-role: Founder of Masar Tech
 contact: https://abdallah-sayed-portfolio.vercel.app/#contact
 plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed, jekyll-redirect-from]
 exclude: [README.md, LICENSE, card.html]
