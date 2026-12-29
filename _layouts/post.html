@@ -5,12 +5,13 @@ layout: default
 <h1>{{ page.title }}</h1>
 <p class="by"><a href="/about/">عبدالله سيد</a> {% include date.html date=page.date %}</p>
 <div class="text">{{ content }}</div>
+{% if page.sources %}<div class="refs"><section aria-label="المصادر"><h2>المصادر</h2><ul>{% for s in page.sources %}{% assign x = s | split: " | " %}<li><a href="{{ x[1] }}">{{ x[0] }}</a></li>{% endfor %}</ul></section>{% if page.more %}<section aria-label="لو عايز تعرف أكتر"><h2>لو عايز تعرف أكتر</h2><ul>{% for s in page.more %}{% assign x = s | split: " | " %}<li><a href="{{ x[1] }}">{{ x[0] }}</a></li>{% endfor %}</ul></section>{% endif %}</div>{% endif %}
 <div class="who end"><a class="sign big" href="/about/" aria-label="عبدالله سيد"></a><p class="job" lang="en" dir="ltr">{{ site.job }}</p></div>
 <div class="after">
 <a class="button" href="https://wa.me/?text={{ page.title | append: ' ' | append: site.url | append: page.url | url_encode }}">ابعته لحد هيفيده</a>
-<a href="https://github.com/AbdallahSay/AbdallahSay.github.io/discussions">حاجة ما اشتغلتش؟ اسأل هنا</a>
 </div>
 <nav class="more" aria-label="مقالات تانية"><h2>كمّل قراية</h2>
 {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}{% for p in others limit: 3 %}<a href="{{ p.url }}">{{ p.title }}</a>{% endfor %}</nav>
 </article>
 {% include contact.html %}
+<script src="/assets/post.js" defer></script>
