@@ -1,0 +1,32 @@
+---
+layout: default
+title: عبدالله سيد | بناء البرامج بالـ AI من غير غلطاته
+---
+<section class="page hero">
+<div>
+<h1>الـ AI بيقول "خلصت". أنا بدوّر على اللي فلت منه.</h1>
+<p>أنا عبدالله سيد. ببني برامج ومواقع من القاهرة بمساعدة الـ AI، وبكتب هنا عن الغلطات اللي عدّت من الاختبارات واتمسكت بعدها.</p>
+<a class="button" href="#posts">اقرا المقالات</a>
+</div>
+<div class="game" id="game">
+<h2>فين الغلطة؟</h2>
+<p class="ask">كل حاجة هنا شكلها سليم. دوس على الغلط.</p>
+<div class="sheet">
+<p class="scene">حجز ملعب. الساعة دلوقتي <b>3:00 العصر</b>.</p>
+<div class="rows"><button>النهارده 10:00 الصبح</button><button>النهارده 5:00 المغرب</button><button>النهارده 7:00 بالليل</button><button>النهارده 9:00 بالليل</button></div>
+</div>
+<p class="note" aria-live="polite"></p>
+<button class="next" hidden>واحدة كمان</button>
+</div>
+</section>
+<section class="page" id="posts"><h2>المقالات</h2>
+<div class="posts">{% for p in site.posts %}<a class="card" href="{{ p.url }}"><h3>{{ p.title }}</h3><p>{{ p.description }}</p>{% include date.html date=p.date %}</a>{% endfor %}</div>
+</section>
+<section class="page work"><h2>حاجات بنيتها وتقدر تفتحها</h2>
+<ul>
+<li><a href="https://abdallahsay.github.io/engineering-plugins/">21 plugin لـ Claude Code</a> بتقود المشروع من الفكرة لأول عميل. مفتوحة المصدر، وشرحها بالعربي.</li>
+<li><a href="https://factory-quote-frontend.vercel.app">Factory Quote Generator</a> بيحوّل بيانات البيع لعرض سعر Word وPDF للمصانع.</li>
+<li><a href="https://nabra-studio.vercel.app">Nabra Studio</a> بيحوّل الصوت لنص، والنص لصوت بالمصري والفصحى.</li>
+</ul></section>
+{% include contact.html %}
+<script src="/assets/game.js" defer></script>

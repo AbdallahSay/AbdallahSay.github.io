@@ -1,0 +1,22 @@
+title: عبدالله سيد
+description: مدونة عبدالله سيد عن بناء البرامج بالـ AI، والغلطات اللي بتعدّي من الاختبارات، وإزاي تتمسك.
+url: https://abdallahsay.github.io
+baseurl: ""
+lang: ar
+locale: ar_EG
+timezone: Africa/Cairo
+permalink: /:title/
+author:
+  name: عبدالله سيد
+  url: https://abdallahsay.github.io/about/
+social:
+  name: عبدالله سيد
+  links: [https://github.com/AbdallahSay, https://abdallah-sayed-portfolio.vercel.app]
+contact: https://abdallah-sayed-portfolio.vercel.app/#contact
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+exclude: [README.md, LICENSE, card.html]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { image: /assets/card.png }
